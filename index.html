@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>松间食堂 | 餐馆首页</title>
+    <meta
+      name="description"
+      content="松间食堂是一家以当季食材、开放厨房和舒适晚餐体验为核心的城市餐馆。"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="松间食堂首页">
+        <span class="brand-mark">松</span>
+        <span>松间食堂</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#menu">菜单</a>
+        <a href="#story">理念</a>
+        <a href="#visit">到店</a>
+        <a class="nav-reserve" href="#reserve">订位</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="餐馆首页首屏">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=85"
+          alt="餐桌上的当季菜肴与温暖灯光"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">当季菜单 · 开放厨房 · 城市晚餐</p>
+          <h1>松间食堂</h1>
+          <p class="hero-copy">
+            用清爽的时令食材、炭火香气和一杯好酒，把一顿晚餐留得久一点。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#reserve">预订座位</a>
+            <a class="button button-secondary" href="#menu">查看菜单</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro band" id="story">
+        <div class="section-kicker">今日供应</div>
+        <div class="intro-grid">
+          <h2>从市场到餐桌，每天重新决定味道。</h2>
+          <p>
+            主厨团队清晨挑选蔬菜、海鲜与手工乳酪，晚餐菜单随季节微调。我们保留食材本身的轻盈，也让烤炉、香草与酱汁带来足够的记忆点。
+          </p>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">菜单精选</p>
+            <h2>晚餐里最受欢迎的几道菜</h2>
+          </div>
+          <a class="text-link" href="#reserve">今晚来试试</a>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=80"
+              alt="香草烤鸡与蔬菜"
+            />
+            <div>
+              <span>招牌</span>
+              <h3>香草炭烤春鸡</h3>
+              <p>柠檬百里香、烤蒜泥、当季小胡萝卜。</p>
+              <strong>¥128</strong>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80"
+              alt="手工披萨"
+            />
+            <div>
+              <span>窑炉</span>
+              <h3>番茄布拉塔披萨</h3>
+              <p>慢发酵饼底、罗勒油、烟熏海盐。</p>
+              <strong>¥96</strong>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+              alt="彩色蔬菜沙拉"
+            />
+            <div>
+              <span>清爽</span>
+              <h3>市场蔬菜沙拉</h3>
+              <p>烤南瓜籽、羊乳酪、柑橘油醋汁。</p>
+              <strong>¥68</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience band">
+        <div class="experience-copy">
+          <p class="section-kicker">用餐体验</p>
+          <h2>适合约会，也适合下班后的临时聚餐。</h2>
+          <p>
+            前区是明亮的吧台，后区是安静的长桌。你可以只点小食和酒，也可以把晚餐交给我们的四道式季节菜单。
+          </p>
+        </div>
+        <div class="feature-list" aria-label="餐馆特色">
+          <div>
+            <strong>18:00</strong>
+            <span>晚餐开始</span>
+          </div>
+          <div>
+            <strong>32</strong>
+            <span>室内座位</span>
+          </div>
+          <div>
+            <strong>4 道</strong>
+            <span>季节套餐</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="visit-panel">
+          <p class="section-kicker">到店信息</p>
+          <h2>上海市徐汇区衡山路 128 号</h2>
+          <dl>
+            <div>
+              <dt>营业时间</dt>
+              <dd>周二至周日 18:00 - 23:00</dd>
+            </div>
+            <div>
+              <dt>联系电话</dt>
+              <dd>021-6266-0918</dd>
+            </div>
+            <div>
+              <dt>适合</dt>
+              <dd>晚餐、约会、小型聚会、吧台独酌</dd>
+            </div>
+          </dl>
+        </div>
+        <img
+          class="visit-image"
+          src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=82"
+          alt="温暖灯光下的餐厅室内空间"
+        />
+      </section>
+
+      <section class="reserve" id="reserve">
+        <div>
+          <p class="section-kicker">预订</p>
+          <h2>今晚留一张桌。</h2>
+          <p>提交后我们会在 15 分钟内电话确认。六人以上聚餐可备注需求。</p>
+        </div>
+        <form class="reserve-form">
+          <label>
+            <span>姓名</span>
+            <input type="text" name="name" placeholder="你的姓名" required />
+          </label>
+          <label>
+            <span>人数</span>
+            <select name="party" required>
+              <option value="">选择人数</option>
+              <option>2 人</option>
+              <option>3-4 人</option>
+              <option>5-6 人</option>
+              <option>6 人以上</option>
+            </select>
+          </label>
+          <label>
+            <span>日期</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>电话</span>
+            <input type="tel" name="phone" placeholder="手机号码" required />
+          </label>
+          <button class="button button-primary" type="submit">提交预订</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>松间食堂</span>
+      <span>Seasonal Table Since 2026</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
